@@ -1,0 +1,133 @@
+{
+  "inventory": {
+    "disk_limit": 553,
+    "write_reserve": 95,
+    "codec": "zlib with zdict",
+    "segments": [
+      {
+        "object": "A",
+        "gen": 1,
+        "dictionary": "dictionary-shared",
+        "start": 0,
+        "length": 211,
+        "payload": "stored-a0",
+        "digest": "34c2d54e7929a163c9a86d91abc286bf80e0f92d9f5fc38102576aa28b9d2ebc"
+      },
+      {
+        "object": "A",
+        "gen": 1,
+        "dictionary": "dictionary-shared",
+        "start": 211,
+        "length": 211,
+        "payload": "stored-a1",
+        "digest": "4d3f21c61440d3ecee061de0d67924b62d603bca6591b0d8dabba5f89d0637a6"
+      },
+      {
+        "object": "A",
+        "gen": 1,
+        "dictionary": "dictionary-shared",
+        "start": 422,
+        "length": 211,
+        "payload": "stored-a2",
+        "digest": "5b986e980f05138161fa3eda92508048201e4ffa5d65bcba01b8c1344c3653bf"
+      },
+      {
+        "object": "A",
+        "gen": 1,
+        "dictionary": "dictionary-shared",
+        "start": 633,
+        "length": 159,
+        "payload": "stored-a3",
+        "digest": "25d34f2bf0232db46b6a706a8effa1bc86cad4232fd2a93c75af8328b9e1e975"
+      },
+      {
+        "object": "B",
+        "gen": 1,
+        "dictionary": "dictionary-old",
+        "start": 0,
+        "length": 211,
+        "payload": "stored-b0",
+        "digest": "b37086dccd9eb33cb40e53520b85d617f5e6542e0e597b6a3b6bdddf662ae115"
+      },
+      {
+        "object": "B",
+        "gen": 1,
+        "dictionary": "dictionary-old",
+        "start": 211,
+        "length": 211,
+        "payload": "stored-b1",
+        "digest": "f237fef0bdcfe5037b3d2992da6feddc019d209c7d8fa3385543a0dfa21d65a4"
+      },
+      {
+        "object": "B",
+        "gen": 1,
+        "dictionary": "dictionary-old",
+        "start": 422,
+        "length": 73,
+        "payload": "stored-b2",
+        "digest": "9dca6b7aa782354af6086d514a3c609a3b344f1894834b9d0346e35da7741c86"
+      }
+    ],
+    "logical": {
+      "A": "text-a",
+      "B": "text-b"
+    },
+    "candidate": {
+      "payload": "dictionary-candidate",
+      "chunk_bytes": [
+        132,
+        211
+      ]
+    }
+  },
+  "payloads": {
+    "text-a": {
+      "bytes": 792,
+      "sha256": "2f72669ec2cc78085a671ae04cc18e97e1a009b3ae0c2313f745973edf246037"
+    },
+    "text-b": {
+      "bytes": 495,
+      "sha256": "2872f3da379ef78a1b16c9aebc394e4bd9e458e7f23c7c2c674bc469d911f950"
+    },
+    "dictionary-old": {
+      "bytes": 42,
+      "sha256": "fb0d13df4b90c5897b6bc46f3ccab603f7aadbdf6269155d2c452c90445cf47c"
+    },
+    "dictionary-shared": {
+      "bytes": 61,
+      "sha256": "4d46def468d1cb2951f30e82db59cb45f7c7abcd32dcd8be7631497c6be3676b"
+    },
+    "dictionary-candidate": {
+      "bytes": 72,
+      "sha256": "36df05e6bb91dfa0264aa2a47d88cdcc274d6308b1ce0f95869e623cab25c7df"
+    },
+    "stored-a0": {
+      "bytes": 23,
+      "sha256": "05f58cd3d056417e8939b2d45a39fca4135a5a5157780876724b62259b8a59f1"
+    },
+    "stored-a1": {
+      "bytes": 25,
+      "sha256": "b9754de9a374cfa0418bcdc57be03ac7beeccaf6ee5c51a3c81c012c1660de9c"
+    },
+    "stored-a2": {
+      "bytes": 25,
+      "sha256": "9fe8759c21de4b2293c6e5aa2487595a89edc8ebcd9ebba5507b2b9291310066"
+    },
+    "stored-a3": {
+      "bytes": 25,
+      "sha256": "ff3e11bfed4466ec06a6b9dd0ab0c699cd1dd6b12809e78d782bf029e245589b"
+    },
+    "stored-b0": {
+      "bytes": 31,
+      "sha256": "73ed785891e65c03241823dc29c3d024112775613d3411d06810bbe314235d8d"
+    },
+    "stored-b1": {
+      "bytes": 31,
+      "sha256": "4c6c7fe56c4fdd8699e53f76c9804c3fad778472b6e3b9a4057e4e9d759d2f9b"
+    },
+    "stored-b2": {
+      "bytes": 32,
+      "sha256": "9b4149329b5f4baa5f05a4ab25d8c96ba2e7fcb06a4391551d93ee1e3e57c58f"
+    }
+  }
+}

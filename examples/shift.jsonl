@@ -1,0 +1,12 @@
+{"time": 1, "kind": "open_reader", "id": "d1", "object": "A", "start": 100, "end": 700}
+{"time": 2, "kind": "read_piece", "id": "d1", "length": 100}
+{"time": 3, "kind": "rewrite", "id": "rr", "object": "A", "dictionary": "dictionary-candidate", "segment_bytes": 132}
+{"time": 4, "kind": "ingest", "object": "C", "payload": "text-b", "dictionary": "dictionary-old"}
+{"time": 5, "kind": "device_limit", "delta": -46}
+{"time": 6, "kind": "dictionary_fault", "payload": "dictionary-candidate"}
+{"time": 7, "kind": "choose_prior", "object": "A", "gen": 1}
+{"time": 8, "kind": "delete_request", "payload": "dictionary-shared"}
+{"time": 10, "kind": "read_piece", "id": "d1", "length": 300}
+{"time": 11, "kind": "restart"}
+{"time": 13, "kind": "read_piece", "id": "d1", "length": 200}
+{"time": 14, "kind": "close_reader", "id": "d1"}

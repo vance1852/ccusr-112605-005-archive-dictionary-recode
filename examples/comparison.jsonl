@@ -1,0 +1,8 @@
+{"time": 1, "kind": "open_reader", "id": "d2", "object": "B", "start": 41, "end": 487}
+{"time": 2, "kind": "rewrite", "id": "ry", "object": "B", "dictionary": "dictionary-candidate", "segment_bytes": 211}
+{"time": 3, "kind": "delete_request", "payload": "dictionary-old"}
+{"time": 4, "kind": "read_piece", "id": "d2", "length": 85}
+{"time": 5, "kind": "read_piece", "id": "d2", "length": 361}
+{"time": 6, "kind": "close_reader", "id": "d2"}
+{"time": 7, "kind": "restart"}
+{"time": 9, "kind": "read", "object": "B", "start": 12, "end": 140}
